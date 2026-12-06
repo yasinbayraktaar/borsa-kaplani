@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12100e">
+<meta name="description" content="BIST hisseleri için canlı fiyat, mali tablo analizi, portföy ve takas değerlendirmesi.">
+<title>Borsa Kaplanı</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐯</text></svg>">
+<link rel="manifest" href="manifest.json">
+<!-- SURUM: kod her degistiginde bu sayiyi artir. GitHub Pages ve tarayicilar
+     css/js dosyalarini agresif onbellege aldigi icin, sorgu parametresi
+     degismezse kullanicilar eski surumu gormeye devam eder. -->
+<link rel="stylesheet" href="css/style.css?s=2">
+</head>
+<body>
+
+<header class="ust">
+  <div class="ust-ic">
+    <a class="marka" href="#/panel">
+      <span class="marka-ikon">🐯</span>
+      <span class="marka-ad">Borsa Kaplanı</span>
+    </a>
+    <div class="ust-sag">
+      <div class="endeks" id="endeksKutu"></div>
+      <button class="ikon-dugme" id="yenileDugme" title="Fiyatları yenile" aria-label="Fiyatları yenile">⟳</button>
+    </div>
+  </div>
+  <div class="tazelik" id="tazelikSerit"></div>
+</header>
+
+<main id="icerik" class="icerik">
+  <div class="yukleniyor"><div class="spinner"></div><p>Veriler yükleniyor…</p></div>
+</main>
+
+<nav class="alt-menu">
+  <a href="#/panel"   data-yol="panel"   class="menu-og"><span class="menu-ikon">📊</span><span>Panel</span></a>
+  <a href="#/plan"    data-yol="plan"    class="menu-og"><span class="menu-ikon">🎯</span><span>Plan</span></a>
+  <a href="#/tara"    data-yol="tara"    class="menu-og"><span class="menu-ikon">🔍</span><span>Tara</span></a>
+  <a href="#/portfoy" data-yol="portfoy" class="menu-og"><span class="menu-ikon">💼</span><span>Portföy</span></a>
+</nav>
+
+<script src="js/ortak.js?s=2"></script>
+<script src="js/grafik.js?s=2"></script>
+<script src="js/panel.js?s=2"></script>
+<script src="js/plan.js?s=2"></script>
+<script src="js/tara.js?s=2"></script>
+<script src="js/hisse.js?s=2"></script>
+<script src="js/portfoy.js?s=2"></script>
+<script src="js/app.js?s=2"></script>
+</body>
+</html>
